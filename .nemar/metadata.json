@@ -1,0 +1,118 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Mustafa Aykut Kural": {},
+    "Lene Duez": {},
+    "Vibeke Sejer Hansen": {},
+    "Pål Gunnar Larsson": {},
+    "Stefan Rampp": {
+      "orcid": "0000-0002-4826-1520",
+      "affiliations": [
+        {
+          "name": "Universitätsklinikum Erlangen",
+          "identifier": "https://ror.org/0030f2a11",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Reinhard Schulz": {},
+    "Hatice Tankisi": {},
+    "Richard Wennberg": {
+      "orcid": "0000-0002-1865-2280",
+      "affiliations": [
+        {
+          "name": "University of Toronto",
+          "identifier": "https://ror.org/03dbr7087",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bo Bibby": {},
+    "Michael Scherg": {},
+    "Sandor Beniczky": {
+      "orcid": "0000-0002-6035-6581",
+      "affiliations": [
+        {
+          "name": "Aarhus University Hospital",
+          "identifier": "https://ror.org/040r8fr65",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.xsj3tx99w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/braincomms/fcad111",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001001",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001001",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0105-7",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "62.32 MB (201 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from a clinical validation study of criteria for defining interictal epileptiform discharges (IEDs) in EEG. The dataset is a BIDS conversion of the Dryad deposit by Kural et al. and supports evaluation of how reliably IEDs can be identified in clinical EEG using standardized criteria.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "clinical validation"
+    }
+  ],
+  "source_hash": "a76d842c87d871efa08162b6078e56afbe32dfb9a9f38840ef2e6e0d9b07353d"
+}
