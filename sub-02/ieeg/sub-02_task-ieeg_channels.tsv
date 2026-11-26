@@ -1,0 +1,27 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+E FP1-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E FP2-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E F3-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E F4-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E C3-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E C4-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	bad	held/clipped rail samples (held=0.057, rail=0.000)
+E P3-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E P4-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	bad	held/clipped rail samples (held=0.054, rail=0.000)
+E O1-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E O2-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E F7-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E F8-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E T7-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E T8-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E P7-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E P8-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E P9-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E P10-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E Fz-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E Cz-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	bad	held/clipped rail samples (held=0.064, rail=0.000)
+E Pz-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	bad	held/clipped rail samples (held=0.064, rail=0.000)
+E F9-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E F10-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E T9-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+E T10-Ref	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a
+P EKG	SEEG	uV	0.0	250.0	StereoEEG	500.0	good	n/a

@@ -1,0 +1,41 @@
+{
+  "Name": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Mustafa Aykut Kural",
+    "Lene Duez",
+    "Vibeke Sejer Hansen",
+    "Pål Gunnar Larsson",
+    "Stefan Rampp",
+    "Reinhard Schulz",
+    "Hatice Tankisi",
+    "Richard Wennberg",
+    "Bo Bibby",
+    "Michael Scherg",
+    "Sandor Beniczky"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was approved by the Wayne State University Institutional Review Board. (europepmc:PMC10204271 (doi:10.1093/braincomms/fcad111))"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.xsj3tx99w",
+    "https://doi.org/10.1093/braincomms/fcad111"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5061/dryad.xsj3tx99w",
+      "DOI": "doi:10.5061/dryad.xsj3tx99w"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

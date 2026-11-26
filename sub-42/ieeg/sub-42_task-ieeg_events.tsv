@@ -1,0 +1,4 @@
+onset	duration	trial_type	value	sample
+0.0	0.0	Marker: Review Progress	3	0
+6.144	0.0	Marker: Annotation	1	3072
+11.97	0.0	Marker: Hawk_Cmd_Log	2	5985
