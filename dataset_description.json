@@ -23,13 +23,13 @@
     }
   ],
   "License": "CC0-1.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
-    "The study was approved by the Wayne State University Institutional Review Board. (europepmc:PMC10204271 (doi:10.1093/braincomms/fcad111))"
+    "The regional ethics committee reviewed and cleared this project, in which only deidentified patient data were collected. According to Danish regulations, this study did not need written informed consent from the patients because it involved a retrospective analysis of anonymized data. The study was registered in ClinicalTrials.gov (Unique Protocol ID: CIED; identifier: NCT03533374). (europepmc:PMC7526669 (doi:10.1212/WNL.0000000000009439))"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5061/dryad.xsj3tx99w",
-    "https://doi.org/10.1093/braincomms/fcad111"
+    "https://doi.org/10.1212/WNL.0000000000009439"
   ],
   "SourceDatasets": [
     {

@@ -1,3 +1,8 @@
+1.0.2 2026-12-02
+  - dataset_description.json: corrected primary publication DOI in ReferencesAndLinks to https://doi.org/10.1212/WNL.0000000000009439 (Kural et al. 2020, PMC7526669) and replaced EthicsApprovals with the verbatim statement from that paper (replacing an unrelated article reference).
+  - README: added What this dataset is, Source and license, Contents, Conversion, Known limitations, Ethics, and Citation sections derived from the dataset files and Dryad record, explicitly clarifying that these clinical scalp EEG segments are stored under the ieeg/ datatype (task-ieeg), and fixed the At a glance section reference.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1). No data file changed.
+
 1.0.1 2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: SourceDatasets DOI bare.
