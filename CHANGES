@@ -1,3 +1,8 @@
+1.0.3 2026-12-02
+  - Migrated all 100 clinical scalp EEG recordings from sub-*/ieeg/ (_task-ieeg_ieeg.*) to BIDS scalp sub-*/eeg/ (_task-clinical_eeg.*) with zero modification to any raw .eeg binary signal bytes or annotation markers.
+  - Updated internal DataFile= and MarkerFile= pointers in all 100 .vhdr and .vmrk files, updated all 100 sub-*_scans.tsv paths, updated *_channels.tsv channel types/descriptions (E *-Ref -> EEG/ElectroEncephaloGram; P EKG -> ECG/ElectroCardioGram), updated *_eeg.json sidecars (TaskName=clinical, EEGReference=n/a, EEGChannelCount/ECGChannelCount, removed iEEG-only fields), and removed empty all-n/a iEEG-only *_electrodes.* and *_coordsystem.json files.
+  - Updated README to reflect the BIDS scalp eeg/ layout and EEG-BIDS citation; Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-02
   - dataset_description.json: corrected primary publication DOI in ReferencesAndLinks to https://doi.org/10.1212/WNL.0000000000009439 (Kural et al. 2020, PMC7526669) and replaced EthicsApprovals with the verbatim statement from that paper (replacing an unrelated article reference).
   - README: added What this dataset is, Source and license, Contents, Conversion, Known limitations, Ethics, and Citation sections derived from the dataset files and Dryad record, explicitly clarifying that these clinical scalp EEG segments are stored under the ieeg/ datatype (task-ieeg), and fixed the At a glance section reference.

@@ -2,9 +2,7 @@
 
 ## What this dataset is
 
-Clinical scalp electroencephalography (EEG) segments containing sharp waveforms from 100 patients with and without epilepsy, released on Dryad with Kural et al. (2020, *Neurology*, doi:10.1212/WNL.0000000000009439) to validate the six sensor-space criteria of the International Federation of Clinical Neurophysiology (IFCN) and a source-space method for identifying interictal epileptiform discharges (IEDs).
-
-**Modality note:** Although the source Dryad release consists of clinical scalp EEG recordings (EDF files with standard 10-20 electrode labels such as `E FP1-Ref`, `E FP2-Ref`, `E F3-Ref`, `E F4-Ref`, `E C3-Ref`), this BIDS conversion stores them under the `ieeg/` datatype (`task-ieeg`, channel type `SEEG`) in BrainVision format without modifying the underlying signal samples.
+This BIDS dataset contains 100 anonymized routine clinical scalp EEG excerpts (11.0-14.0 s each, 500 Hz, 20-26 channels) from 100 patients (`sub-01` through `sub-100`), released on Dryad as supplementary data for Kural et al. (2020, *Neurology*). The recordings were used by seven clinical neurophysiologists to validate the six sensor-space criteria of the International Federation of Clinical Neurophysiology (IFCN) and a source-space method for identifying interictal epileptiform discharges (IEDs).
 
 ## Source and license
 
@@ -15,19 +13,18 @@ Clinical scalp electroencephalography (EEG) segments containing sharp waveforms 
 ## Contents
 
 - Participants: 100 (`sub-01` through `sub-100`).
-- Recordings: 100 continuous BrainVision recordings (`sub-<NN>/ieeg/sub-<NN>_task-ieeg_ieeg.{vhdr,vmrk,eeg}`), 1 per participant, 11.00-14.00 s each (0.351 h total).
-- Sampling rate: 500 Hz (PowerLineFrequency 50 Hz; sidecar `Manufacturer`: Brain Products).
-- Channels: 26 channels in 97 recordings and 20 channels in 3 recordings (2,582 channels total, units `uV`, typed `SEEG` in `*_channels.tsv`).
+- Recordings: 100 continuous scalp EEG BrainVision recordings (`sub-<NN>/eeg/sub-<NN>_task-clinical_eeg.{vhdr,vmrk,eeg}`), 1 per participant, 11.00-14.00 s each (0.351 h total).
+- Sampling rate: 500 Hz (`PowerLineFrequency`: 50 Hz; sidecar `Manufacturer`: Brain Products).
+- Channels: 26 channels (25 scalp `EEG` + 1 `ECG` channel `P EKG`) in 97 recordings and 20 channels (19 scalp `EEG` + 1 `ECG` channel `P EKG`) in 3 recordings (2,482 `EEG` + 100 `ECG` = 2,582 channels total, units `uV`, standard 10-20 / IFCN inferior temporal scalp labels `E FP1-Ref`, `E FP2-Ref`, etc.).
 - Events: 100 `*_events.tsv` files preserving EDF annotation markers (predominantly `Marker: Annotation` and `Marker: Review Progress`).
 
 ## Conversion
 
-The 100 source EDF files from Dryad were converted to BrainVision format using MNE-BIDS 0.20.0 without altering signal values or sampling rate (500 Hz, units `uV`). EDF annotations were exported to `*_events.tsv`. Channels exhibiting held or clipped rail samples were flagged `status = bad` in `*_channels.tsv` with quantitative `status_description` entries.
+The 100 source EDF files from Dryad were converted to BrainVision format using MNE-BIDS 0.20.0 without altering signal values or sampling rate (500 Hz, units `uV`), and organized under BIDS scalp `eeg/` (`task-clinical`). EDF annotations were exported to `*_events.tsv` and BrainVision `.vmrk` markers verbatim. Channels exhibiting held or clipped rail samples were flagged `status = bad` in `*_channels.tsv` with quantitative `status_description` entries.
 
 ## Known limitations
 
-- Datatype and task label: the recordings are scalp EEG segments stored under the BIDS `ieeg/` datatype with task label `ieeg` and channel type `SEEG`; readers should interpret electrode names (`E FP1-Ref`, etc.) as scalp 10-20 channels.
-- Electrode coordinates (`*_electrodes.tsv` / `*_coordsystem.json`) and recording reference (`iEEGReference`) are `n/a` (not provided in the source EDF files).
+- 3D electrode coordinates and recording reference (`EEGReference`) were not provided in the source EDF files, so `EEGReference` is recorded as `n/a` and no `*_electrodes.tsv` or `*_coordsystem.json` files are included.
 - Participant demographics (`age`, `sex`, `hand`, `weight`, `height` in `participants.tsv`) are `n/a` (not included in the Dryad release).
 - Per-recording clinical diagnosis and expert rater scores are described in the published article and Dryad metadata rather than in BIDS tables.
 
@@ -43,8 +40,8 @@ Mustafa Aykut Kural, Lene Duez, Vibeke Sejer Hansen, Pål Gunnar Larsson, Stefan
 
 Software references:
 - Appelhoff et al. (2019), MNE-BIDS, *Journal of Open Source Software* 4:1896, https://doi.org/10.21105/joss.01896
-- Holdgraf et al. (2019), iEEG-BIDS, *Scientific Data* 6:102, https://doi.org/10.1038/s41597-019-0105-7
+- Pernet et al. (2019), EEG-BIDS, *Scientific Data* 6:103, https://doi.org/10.1038/s41597-019-0104-8
 
 ## At a glance
 
-- 100 participant(s); 100 BrainVision recording(s); 500 Hz; 20-26 channels; task(s): ieeg (scalp EEG stored under `ieeg/`; conversion is signal-identical; details in Conversion above).
+- 100 participant(s); 100 scalp EEG BrainVision recording(s); 500 Hz; 20-26 channels (19-25 EEG + 1 ECG); task(s): clinical (conversion is signal-identical; details in Conversion above).

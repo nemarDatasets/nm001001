@@ -1,0 +1,17 @@
+{
+  "TaskName": "clinical",
+  "TaskDescription": "Routine clinical scalp EEG excerpt evaluated for interictal epileptiform discharges (Kural et al., 2020).",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 13.998,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGChannelCount": 25,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

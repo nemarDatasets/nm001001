@@ -23,7 +23,7 @@
     }
   ],
   "License": "CC0-1.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "The regional ethics committee reviewed and cleared this project, in which only deidentified patient data were collected. According to Danish regulations, this study did not need written informed consent from the patients because it involved a retrospective analysis of anonymized data. The study was registered in ClinicalTrials.gov (Unique Protocol ID: CIED; identifier: NCT03533374). (europepmc:PMC7526669 (doi:10.1212/WNL.0000000000009439))"
   ],
