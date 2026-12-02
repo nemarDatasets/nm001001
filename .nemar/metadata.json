@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
-  "description": "This dataset contains scalp EEG recordings used in a clinical validation study of criteria for identifying interictal epileptiform discharges (IEDs). It was converted to BIDS format from the original Dryad deposit (Kural et al.) and includes data from 100 participants. The recordings support research on EEG-based diagnosis of epilepsy and on standardizing IED definitions.",
+  "description": "Short clinical scalp EEG segments containing sharp waveforms from 100 patients with and without epilepsy, originally released on Dryad to validate the six IFCN sensor-space criteria and a source-space method for identifying interictal epileptiform discharges (IEDs). This BIDS conversion stores the recordings in BrainVision format, with EDF annotations preserved as events. The signal samples are unchanged from the source release.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,18 +50,23 @@
       "term": "EEG"
     },
     {
-      "term": "interictal epileptiform discharges"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
+      "term": "interictal epileptiform discharges"
+    },
+    {
       "term": "clinical validation"
     },
     {
-      "term": "electroencephalography"
+      "term": "IFCN criteria"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -69,11 +74,6 @@
       "identifier": "10.5061/dryad.xsj3tx99w",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1093/braincomms/fcad111",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001001",
@@ -94,6 +94,11 @@
       "identifier": "10.1038/s41597-019-0105-7",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1212/WNL.0000000000009439",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -112,5 +117,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5ee14ea3b6dccd075ce4485bfa296af64090d61244d123aef120a448a5ec561d"
+  "methods_description": "The 100 source EDF recordings (500 Hz, 20-26 channels, standard 10-20 labels) were converted to BrainVision format with MNE-BIDS 0.20.0 without altering signal values or sampling rate. EDF annotations were exported to events.tsv files. Channels with held or clipped rail samples were flagged as bad in channels.tsv.",
+  "source_hash": "fe0f1cc91480ba665a4cb423014ee00882f894877a0095baf5045bd433297f39"
 }
