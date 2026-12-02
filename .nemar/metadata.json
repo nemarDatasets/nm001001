@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
-  "description": "Short clinical scalp EEG segments containing sharp waveforms from 100 patients with and without epilepsy, originally released on Dryad to validate the six IFCN sensor-space criteria and a source-space method for identifying interictal epileptiform discharges (IEDs). This BIDS conversion stores the recordings in BrainVision format, with EDF annotations preserved as events. The signal samples are unchanged from the source release.",
+  "description": "This dataset contains 100 anonymized routine clinical scalp EEG excerpts (11-14 s each, 500 Hz, 20-26 channels) from 100 patients. The recordings were used by seven clinical neurophysiologists to validate the six IFCN sensor-space criteria and a source-space method for identifying interictal epileptiform discharges (IEDs). The data were converted from the original Dryad EDF release to BIDS using BrainVision format.",
+  "methods_description": "Routine clinical scalp EEG excerpts were recorded at 500 Hz with 19-25 scalp electrodes in the 10-20 system with IFCN inferior temporal labels, plus one ECG channel. The source EDF files were converted to BrainVision format with MNE-BIDS 0.20.0 without altering signal values, and EDF annotations were exported to events files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -58,15 +59,13 @@
       "term": "interictal epileptiform discharges"
     },
     {
-      "term": "clinical validation"
+      "term": "clinical neurophysiology"
     },
     {
       "term": "IFCN criteria"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "scalp EEG"
     }
   ],
   "related_identifiers": [
@@ -91,32 +90,32 @@
       "relation_type": "References"
     },
     {
-      "identifier": "10.1038/s41597-019-0105-7",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "10.1212/WNL.0000000000009439",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
-    "ieeg"
+    "eeg"
   ],
   "sizes": [
-    "62.32 MB (201 files)"
+    "62.44 MB (301 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "The 100 source EDF recordings (500 Hz, 20-26 channels, standard 10-20 labels) were converted to BrainVision format with MNE-BIDS 0.20.0 without altering signal values or sampling rate. EDF annotations were exported to events.tsv files. Channels with held or clipped rail samples were flagged as bad in channels.tsv.",
-  "source_hash": "fe0f1cc91480ba665a4cb423014ee00882f894877a0095baf5045bd433297f39"
+  "source_hash": "36837b4cf0bcd063697a4911668c82e442915e1ac9eb2418b2fb776a350048ff"
 }
