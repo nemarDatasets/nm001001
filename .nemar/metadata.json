@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
+  "description": "This dataset contains scalp EEG recordings used in a clinical validation study of criteria for identifying interictal epileptiform discharges (IEDs). It was converted to BIDS format from the original Dryad deposit (Kural et al.) and includes data from 100 participants. The recordings support research on EEG-based diagnosis of epilepsy and on standardizing IED definitions.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Mustafa Aykut Kural": {},
     "Lene Duez": {},
@@ -41,6 +45,25 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "clinical validation"
+    },
+    {
+      "term": "electroencephalography"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.xsj3tx99w",
@@ -73,14 +96,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Criteria for defining interictal epileptiform discharges in EEG: a clinical validation study",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "62.32 MB (201 files)"
   ],
@@ -92,27 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from a clinical validation study of criteria for defining interictal epileptiform discharges (IEDs) in EEG. The dataset is a BIDS conversion of the Dryad deposit by Kural et al. and supports evaluation of how reliably IEDs can be identified in clinical EEG using standardized criteria.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "interictal epileptiform discharges"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "clinical validation"
-    }
-  ],
-  "source_hash": "a76d842c87d871efa08162b6078e56afbe32dfb9a9f38840ef2e6e0d9b07353d"
+  "source_hash": "5ee14ea3b6dccd075ce4485bfa296af64090d61244d123aef120a448a5ec561d"
 }
