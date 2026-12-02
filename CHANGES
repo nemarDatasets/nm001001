@@ -1,2 +1,9 @@
+1.0.1 2026-12-02
+  - Enrichment: README H1 title inserted.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC0-1.0, verified ethics, privacy-sanitized).
